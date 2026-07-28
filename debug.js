@@ -1,0 +1,1 @@
+const express = require('express'); const taskRoutes = require('./routes/taskRoutes'); const app = express(); app.use(express.json()); app.use('/api/tasks', taskRoutes); const request = new Request('http://localhost:3000/api/tasks', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({}) }); console.log(typeof taskRoutes);
